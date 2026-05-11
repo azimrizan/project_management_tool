@@ -1,0 +1,70 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Alex Rivera",
+      "email": "alex@flowsphere.com",
+      "role": "Lead Engineer",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Alex"
+    }
+  ],
+  "projects": [
+    {
+      "id": "p1",
+      "name": "Quantum Engine",
+      "key": "QE",
+      "status": "In Progress",
+      "progress": 65,
+      "members": ["1"],
+      "description": "Next-gen rendering engine for enterprise dashboards."
+    },
+    {
+      "id": "p2",
+      "name": "Nexus API",
+      "key": "NX",
+      "status": "Planning",
+      "progress": 20,
+      "members": ["1"],
+      "description": "Unified API gateway for distributed services."
+    }
+  ],
+  "tasks": [
+    {
+      "id": "t1",
+      "projectId": "p1",
+      "title": "Implement glassmorphism effect",
+      "status": "In Progress",
+      "priority": "High",
+      "assigneeId": "1",
+      "dueDate": "2026-05-15",
+      "labels": ["UI", "Premium"]
+    },
+    {
+      "id": "t2",
+      "projectId": "p1",
+      "title": "Fix memory leak in chart rendering",
+      "status": "Todo",
+      "priority": "Critical",
+      "assigneeId": "1",
+      "dueDate": "2026-05-12",
+      "labels": ["Bug", "Performance"]
+    }
+  ],
+  "sprints": [
+    {
+      "id": "s1",
+      "name": "Sprint 24 - Momentum",
+      "status": "Active",
+      "startDate": "2026-05-01",
+      "endDate": "2026-05-14",
+      "goals": "Complete the core UI components and start API integration."
+    }
+  ],
+  "aiInsights": {
+    "summary": "Team velocity has increased by 15% this sprint. The 'Quantum Engine' project is on track for the June release.",
+    "risks": [
+      { "id": "r1", "level": "Medium", "description": "Resource bottleneck on the Nexus API project due to upcoming holidays." }
+    ],
+    "health": 88
+  }
+}
